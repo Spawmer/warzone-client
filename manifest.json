@@ -1,5 +1,5 @@
 {
-  "_nota": "MANIFIESTO DEL LAUNCHER WARZONE. El launcher lee este archivo, compara la version instalada con latest_client y patches, y descarga solo lo que falta desde GitHub Releases. Repositorio real: Spawmer/warzone-client (creado 2026-12-09, publico). Release v1.0.9 PUBLICADO 2026-12-09 con las 3 partes del cliente (7-Zip, split 1500M): Client.zip.001 (1.572.864.000 B), Client.zip.002 (1.572.864.000 B), Client.zip.003 (1.119.291.305 B), con sus SHA-256 reales completados 2026-12-09. El launcher las descarga en ese orden, las une en un solo Client.zip, verifica y descomprime. Los sha256 de los parches futuros (v1.0.10) se completan cuando se cree cada parche.",
+  "_nota": "MANIFIESTO DEL LAUNCHER WARZONE. El launcher lee este archivo, compara la version instalada con latest_client y patches, y descarga solo lo que falta desde GitHub Releases. Repositorio real: Spawmer/warzone-client (publico). Release v1.1.0 PUBLICADO 2026-12-11 con las 3 partes del cliente (7-Zip, split 1500M): Client.zip.001 (1.572.864.000 B), Client.zip.002 (1.572.864.000 B), Client.zip.003 (1.336.460.506 B), con sus SHA-256 reales leidos de GitHub. El launcher las descarga en ese orden, las une en un solo Client.zip, verifica y descomprime. El release anterior v1.0.9 fue eliminado el 2026-12-11. Sin parches pendientes: patches vacio hasta que se cree el primer parche real.",
   "base_url": "https://github.com/Spawmer/warzone-client/releases/download",
   "client": {
     "files": [
@@ -7,34 +7,34 @@
         "joined_archive": "Client.zip",
         "name": "Client.zip.001",
         "part": 1,
-        "sha256": "6AFE8E7F5F37A3C65E3A2A0C66D6BAD47DAF6C3DBF50DFC911F7F8DF4A8EC326",
+        "sha256": "C8F5C939EF1B27BED18E264600454EDC3074FE906A522892E5D6F41E8B643638",
         "size_bytes": 1572864000,
         "total_parts": 3,
-        "url": "https://github.com/Spawmer/warzone-client/releases/download/v1.0.9/Client.zip.001"
+        "url": "https://github.com/Spawmer/warzone-client/releases/download/v1.1.0/Client.zip.001"
       },
       {
         "joined_archive": "Client.zip",
         "name": "Client.zip.002",
         "part": 2,
-        "sha256": "027CDDA19F26583668911304180499DDB40163031FD1F41C6EC1E2ADCE9E6CAD",
+        "sha256": "634BA7F531B476D1B3BC78B219746C5308628D554FC57D621BFE0352F52AEBA9",
         "size_bytes": 1572864000,
         "total_parts": 3,
-        "url": "https://github.com/Spawmer/warzone-client/releases/download/v1.0.9/Client.zip.002"
+        "url": "https://github.com/Spawmer/warzone-client/releases/download/v1.1.0/Client.zip.002"
       },
       {
         "joined_archive": "Client.zip",
         "name": "Client.zip.003",
         "part": 3,
-        "sha256": "1970B9227E00B21DF0A1C177992198A6909EB3DDBA470E687DB92C8A7B4692A0",
-        "size_bytes": 1119291305,
+        "sha256": "F135392E4A197DF5332D121577E5746007A32CE7419A7EF4118C2EDBBD866A02",
+        "size_bytes": 1336460506,
         "total_parts": 3,
-        "url": "https://github.com/Spawmer/warzone-client/releases/download/v1.0.9/Client.zip.003"
+        "url": "https://github.com/Spawmer/warzone-client/releases/download/v1.1.0/Client.zip.003"
       }
     ],
-    "version": "1.0.9"
+    "version": "1.1.0"
   },
   "install_dir": "C:\\WARZONE",
-  "latest_client": "1.0.9",
+  "latest_client": "1.1.0",
   "launch": {
     "args": "",
     "exe": "main.exe"
@@ -43,27 +43,6 @@
     "min_version": "1.0.0"
   },
   "manifest_version": 1,
-  "patches": [
-    {
-      "files": [
-        {
-          "install_path": "Patch-v1.0.10.zip",
-          "name": "Patch-v1.0.10.zip",
-          "sha256": "RELLENAR_CON_SHA256_REAL",
-          "size_bytes": 50960794,
-          "url": "https://github.com/Spawmer/warzone-client/releases/download/v1.0.10/Patch-v1.0.10.zip"
-        },
-        {
-          "install_path": "Data/Item-v1.0.10.zip",
-          "name": "Data-Item-v1.0.10.zip",
-          "sha256": "RELLENAR_CON_SHA256_REAL",
-          "size_bytes": 12898406,
-          "url": "https://github.com/Spawmer/warzone-client/releases/download/v1.0.10/Data-Item-v1.0.10.zip"
-        }
-      ],
-      "from": "1.0.9",
-      "version": "1.0.10"
-    }
-  ],
+  "patches": [],
   "repo": "Spawmer/warzone-client"
 }
