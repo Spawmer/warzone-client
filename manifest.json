@@ -44,5 +44,12 @@
   },
   "manifest_version": 1,
   "patches": [],
-  "repo": "Spawmer/warzone-client"
+  "repo": "Spawmer/warzone-client",
+  "gate": {
+    "ticket_url": "https://warzonemu.com/api/launcher/ticket.php",
+    "ports": [
+      55902,
+      55920
+    ]
+  }
 }
